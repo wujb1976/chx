@@ -33,7 +33,12 @@ jobs:
           git config --local user.email "772109739@qq.com"
           git config --local user.name "canghaixiao"
           git add .
-          git commit *.txt -m "Add generated file"
-          git commit *.m3u -m "Add generated file"
+          if ! git diff --cached --quiet -- '*.txt'; then
+            git commit -m "Add generated file" -- '*.txt'
+          fi
+          if ! git diff --cached --quiet -- '*.m3u'; then
+            git commit -m "Add generated file" -- '*.m3u'
+          fi
           #git pull --rebase
           git push -f
+
