@@ -3,42 +3,46 @@ name: itvlist
 on:
   push:
   schedule:
-    - cron: '0 22 * * *'
-  
-   
+    - cron: '0 22 * * *'   # UTC 22:00 = 北京时间次日 06:00
+  workflow_dispatch:        # 允许手动触发，方便测试
 
 jobs:
   build:
-    runs-on: ubuntu-24.04
-    #runs-on: ubuntu-22.04@20240422.1.0
-
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout code
         uses: actions/checkout@v5
-    
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12.3'
 
       - name: Install dependencies
-        #run: pip install selenium==4.19.0 requests==2.31.0 futures==3.0.5 eventlet==0.36.1
         run: pip install selenium requests futures eventlet
 
-      - name: Run itv_all
+      - name: Run ds（尝试爬取最新频道，失败不影响后续步骤）
+        run: python ${{ github.workspace }}/ds.py || true
+
+      - name: 生成 tvlist.txt（ds.txt 有效则覆盖，否则沿用仓库现有文件）
+        run: |
+          if [ -f ds.txt ]; then
+            # 只要 ds.txt 里存在非分类头的真实频道行，就用它覆盖 tvlist.txt
+            if grep -v '#genre#' ds.txt | grep -q .; then
+              grep -v '#genre#' ds.txt > tvlist.txt
+              echo "使用 ds.py 最新爬取结果，共 $(grep -vc '#genre#' ds.txt) 个频道"
+            else
+              echo "ds.py 未爬到有效频道，沿用仓库现有 tvlist.txt"
+            fi
+          fi
+
+      - name: Run itv_all（测速并生成 itvlist.txt / itvlist.m3u）
         run: python ${{ github.workspace }}/tvtest.py
-      
-      - name: 提交更改
+
+      - name: 提交更改（无变化时不再报错）
         run: |
           git config --local user.email "772109739@qq.com"
           git config --local user.name "canghaixiao"
           git add .
-          if ! git diff --cached --quiet -- '*.txt'; then
-            git commit -m "Add generated file" -- '*.txt'
-          fi
-          if ! git diff --cached --quiet -- '*.m3u'; then
-            git commit -m "Add generated file" -- '*.m3u'
-          fi
-          #git pull --rebase
+          git diff --cached --quiet || git commit -m "Add generated file"
           git push -f
-
