@@ -1,4 +1,3 @@
-央视、卫视台,#genre#
 CCTV1-综合,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226016/index.m3u8
 CCTV2-财经,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226540/index.m3u8
 CCTV3-综艺,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8
@@ -312,7 +311,6 @@ FC格斗精选,http://8.138.90.107/公众号【睡眼迷离的猫】/mg.php?id=u
 武汉江汉关,http://8.138.90.107/公众号【睡眼迷离的猫】/mg.php?id=whjhg
 武汉黄鹤楼,http://8.138.90.107/公众号【睡眼迷离的猫】/mg.php?id=whhhl
 
-NewTV,#genre#
 黑莓电影,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225743/index.m3u8
 黑莓动画,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225662/index.m3u8
 动作电影,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225661/index.m3u8
@@ -341,7 +339,6 @@ NewTV,#genre#
 
 
 
-斗鱼,#genre#
 周星驰,http://diyp.zxxoo.work/douyu/122402
 刘华强,http://diyp.zxxoo.work/douyu/2726977
 燕双鹰,http://diyp.zxxoo.work/douyu/3439096
@@ -402,7 +399,6 @@ NewTV,#genre#
 经典小品,https://diyp.ymoo.buzz/douyu/9067836
 王大锤,https://diyp.ymoo.buzz/douyu/9220456
 开心锤锤,https://diyp.ymoo.buzz/douyu/9018297
-虎牙,#genre#
 周星驰,http://diyp.zxxoo.work/huya/11342412
 周星驰粤语,http://diyp.zxxoo.work/huya/11336587
 林正英,http://diyp.zxxoo.work/huya/11342421
@@ -525,7 +521,6 @@ NewTV,#genre#
 经典小品,https://diyp.ymoo.buzz/huya/11602068
 
 
-安徽,#genre#
 安徽公共,http://snapshot-live-ht.ahtv.cn/atvrtmp/143_q_live161829349154529.m3u8
 安徽农业科教,http://snapshot-live-ht.ahtv.cn/atvrtmp/143_q_live161829358013848.m3u8
 安徽国际,http://snapshot-live-ht.ahtv.cn/atvrtmp/143_q_live161829422933950.m3u8
@@ -564,7 +559,6 @@ NewTV,#genre#
 灵璧综合,http://live.cms.anhuinews.com/video/s10003-lbtv/index.m3u8?zanhd
 霍山综合,http://ahhsdb.chinashadt.com:1936/live/stream:ahws.stream/playlist.m3u8?zanhd
 
-北京,#genre#
 北京新闻,http://iptv.8t.cx:8180/udp/239.3.1.159:8000
 北京财经,http://iptv.8t.cx:8180/udp/239.3.1.116:8000
 北京生活,http://iptv.8t.cx:8180/udp/239.3.1.117:8000
@@ -587,7 +581,6 @@ BRTV新闻,http://live.funhillrm.com/5/sd
 房山有线频道,http://live.funhillrm.com/5/sd
 
 
-重庆,#genre#
 大连电视台文体频道,http://live.dltv.cn/hxT7Fc3/12ol8T0.m3u8
 万州三峡移民频道,http://wanzhoulive.cbg.cn:8017/c2F0hmi/1000
 万州影视文艺频道,http://wanzhoulive.cbg.cn:8017/d4ceB1a/1000
@@ -598,7 +591,6 @@ BRTV新闻,http://live.funhillrm.com/5/sd
 忠县文旅频道,https://qxlmlive9.cbg.cn/applive/zxtv2/chunklist.m3u8
 荣昌综合频道,http://183.64.181.25:40023/rongchang01.m3u8
 
-广东,#genre#
 汕头一套综合频道,https://sttv-tsl.cutv.com/lKGXIQa/x2sl8G0.m3u8
 河源公共频道,http://tmpstream.hyrtv.cn/hygg/sd
 河源综合频道,http://tmpstream.hyrtv.cn/xwzh/sd
@@ -642,7 +634,6 @@ GRTN文化,https://glive.grtn.cn/live/wenhua_test0203.m3u8?auth_key=1617289309-0
 河源公共,http://tmpstream.hyrtv.cn/hygg/playlist.m3u8?_upt=c9befc281606112199?zguangd
 河源公共,http://tmpstream.hyrtv.cn/hygg/sd?zguangd
 
-福建,#genre#
 福州新闻,http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 福州生活,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 福州少儿,http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
@@ -675,7 +666,6 @@ GRTN文化,https://glive.grtn.cn/live/wenhua_test0203.m3u8?auth_key=1617289309-0
 龙岩公共频道,http://live.lytv.net.cn/ggpd/sd
 龙岩新闻综合频道,http://stream.lytv.net.cn/2/sd
 
-贵州,#genre#
 贵州卫视,https://live3.lalifeier.eu.org/gzstv/gzws.m3u8?t=1724505629&key=b088e2372889ed064e500fe0707f0d37
 贵州公共,https://live3.lalifeier.eu.org/gzstv/gzgg.m3u8?t=1724505629&key=bbcfb140248db7539133c6becb93a092
 贵州影视,https://live3.lalifeier.eu.org/gzstv/gzwy.m3u8?t=1724505629&key=f8f3c64e9b5964d06b898dbd1feb80f6
@@ -695,11 +685,9 @@ GRTN文化,https://glive.grtn.cn/live/wenhua_test0203.m3u8?auth_key=1617289309-0
 遵义新闻综合频道,http://pluslive.zunyifb.com/xwpd/playlist.m3u8?_upt=f50ab10e1701518067
 遵义都市频道,http://pluslive.zunyifb.com/dspd/playlist.m3u8?_upt=8b3883701701518254
 
-广东,#genre#
 广州影视,https://tencentplaygzrb.gztv.com:443/live/yingshi.m3u8
 广州法治,https://tencentplaygzrb.gztv.com:443/live/fazhi.m3u8
 
-广西,#genre#
 南宁新闻综合,http://hls.nntv.cn/nnlive/NNTV_NEWS_A.m3u8
 南宁影视娱乐,http://hls.nntv.cn/nnlive/NNTV_VOD_A.m3u8
 南宁都市生活,http://hls.nntv.cn/nnlive/NNTV_METRO_A.m3u8
@@ -723,7 +711,6 @@ GRTN文化,https://glive.grtn.cn/live/wenhua_test0203.m3u8?auth_key=1617289309-0
 崇左综合频道,http://111.59.63.32:9901/tsfile/live/1002_1.m3u8
 隆安电视台,http://hls.nntv.cn/nnlive/LATV_A.m3u8
 
-河北,#genre#
 河北卫视,https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1963555056&k=a2a2ee6412906c8b2d9a6fd19116c6d9
 河北经济,https://tv.pull.hebtv.com/jishi/jingjishenghuo.m3u8?t=1963555098&k=188078e4cff948b7252bb3e5f88306b2
 河北农民,https://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1963555153&k=322fe32502d1e3695b0bdef5e698635e
@@ -797,7 +784,6 @@ GRTN文化,https://glive.grtn.cn/live/wenhua_test0203.m3u8?auth_key=1617289309-0
 邯郸新闻综合频道,http://live.hd.hdbs.cn/video/s10001-2021hdxwzh/index.m3u8
 邯郸科教频道,https://jwliveqxzb.hebyun.com.cn/hdkj/hdkj.m3u8
 
-河南,#genre#
 河南卫视4K,http://anhuaweiyu.3322.org:8888/rtp/239.16.10.210:2000?
 河南都市频道,http://115.60.241.249:2000/rtp/225.1.4.52:1081
 河南民生频道,http://115.60.241.249:2000/rtp/225.1.4.53:1082
@@ -940,19 +926,16 @@ GRTN文化,https://glive.grtn.cn/live/wenhua_test0203.m3u8?auth_key=1617289309-0
 鲁山新闻综合频道,http://live.dxhmt.cn:9081/tv/10423-1.m3u8
 鹿邑综合频道,http://live.dxhmt.cn:9081/tv/11628-1.m3u8
 
-海南,#genre#
 海口一套综合频道,http://153.0.158.159:16080/live/hktv1.m3u8
 海口三套城乡经济频道,http://153.0.158.159:16080/live/hktv3.m3u8
 海口二套生活娱乐频道,http://153.0.158.159:16080/live/hktv2.m3u8
 
-湖北,#genre#
 十堰新闻综合频道,https://p8.vzan.com/slowlive/034028687228317362
 十堰经济旅游频道,https://p8.vzan.com/slowlive/701367497774448672
 荆门公共频道,http://stream.jmtv.com.cn/ngpd/sd
 荆门教育频道,http://stream.jmtv.com.cn/ggsh/sd
 荆门新闻频道,http://stream.jmtv.com.cn/xwzh/sd
 
-湖南,#genre#
 湖南卫视,http://120.196.232.43:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226698/1.m3u8
 湘潭公共都市频道,http://live.hnxttv.com:9601/live/dspd/800K/tzwj_video.m3u8
 湘潭新闻综合频道,http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8
@@ -984,7 +967,6 @@ GRTN文化,https://glive.grtn.cn/live/wenhua_test0203.m3u8?auth_key=1617289309-0
 湘潭公共频道,http://live.hnxttv.com:9601/live/dspd/800K/tzwj_video.m3u8?zhund
 湘潭新闻综合,http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8?zhund
 
-湖北,#genre#
 武汉新闻综合,http://stream.appwuhan.com/1tzb/sd
 武汉生活,http://stream.appwuhan.com/3tzb/sd
 武汉电视剧,http://stream.appwuhan.com/2tzb/sd
@@ -1000,7 +982,6 @@ GRTN文化,https://glive.grtn.cn/live/wenhua_test0203.m3u8?auth_key=1617289309-0
 江夏新闻综合,http://59.175.226.142:280/gb28181/xwzh.m3u8
 郧阳新闻综合,http://58.19.198.159:2021/hls1.m3u8
 
-黑龙江,#genre#
 黑龙江新闻法治,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226330/index.m3u8
 黑龙江都市,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226301/index.m3u8
 黑龙江文体,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226239/index.m3u8
@@ -1025,7 +1006,6 @@ GRTN文化,https://glive.grtn.cn/live/wenhua_test0203.m3u8?auth_key=1617289309-0
 鹤岗新闻综合,http://39.134.66.66/PLTV/88888888/224/3221225785/index.m3u8   $咪咕
 七台河公共,http://39.134.66.66/PLTV/88888888/224/3221225800/index.m3u8     $咪咕
 
-甘肃,#genre#
 甘肃卫视,http://221.213.43.82:8888/newlive/live/hls/36
 白银公共频道,http://live.bygd.cn/bygg/sd
 白银综合频道,http://live.bygd.cn/byzh/sd
@@ -1042,7 +1022,6 @@ GRTN文化,https://glive.grtn.cn/live/wenhua_test0203.m3u8?auth_key=1617289309-0
 西和综合,https://play.kankanlive.com/live/1626051451895935.m3u8
 舟曲新闻综合,https://play.kankanlive.com/live/1631185650131909.m3u8
 
-江苏,#genre#
 江苏卫视,https://live3.lalifeier.eu.org/jstv/jsws.m3u8?t=1724505629&key=0a20d0638e403e05fcde13ee33008e7c
 江苏城市,https://live3.lalifeier.eu.org/jstv/jscs.m3u8?t=1724505629&key=eaf274eed07ec0cfad285f0e23a89427
 江苏新闻,https://live3.lalifeier.eu.org/jstv/jsgg.m3u8?t=1724505629&key=ba82deed7323a6e6c6ca55784c57d1e1
@@ -1104,7 +1083,6 @@ GRTN文化,https://glive.grtn.cn/live/wenhua_test0203.m3u8?auth_key=1617289309-0
 靖江新闻综合,http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8
 镇江新闻综合,http://zjtv-wshls.homecdn.com/live/2aa50.m3u8
 
-江西,#genre#
 江西都市,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225584/1/index.m3u8?fmt=ts2hls
 江西经济生活,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226206/1/index.m3u8?fmt=ts2hls
 江西影视旅游,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226291/1/index.m3u8?fmt=ts2hls
@@ -1150,7 +1128,6 @@ GRTN文化,https://glive.grtn.cn/live/wenhua_test0203.m3u8?auth_key=1617289309-0
 分宜TV,http://live02.jxtvcn.com.cn/live-jxtvcn/ganyun_fenyi_tv.m3u8
 井冈山1套,http://live02.jxtvcn.com.cn/live-jxtvcn/ganyun_jgs.m3u8
 
-吉林,#genre#
 吉林卫视,https://live3.lalifeier.eu.org/jlntv/jlws.m3u8?t=1724505629&key=5e7371c541c3bc3bde0d34a66b6f0bee
 吉林都市,https://live3.lalifeier.eu.org/jlntv/jlds.m3u8?t=1724505629&key=fc647bbb77439e50f9457be92a029b5c
 吉林生活,https://live3.lalifeier.eu.org/jlntv/jlsh.m3u8?t=1724505629&key=5a49444a86a7611352e405c94a0ca6ff
@@ -1193,7 +1170,6 @@ GRTN文化,https://glive.grtn.cn/live/wenhua_test0203.m3u8?auth_key=1617289309-0
 柳河综合,http://stream5.jlntv.cn/lh/playlist.m3u8
 通化县综合,http://stream5.jlntv.cn/thx/playlist.m3u8
 
-浙江,#genre#
 浙江卫视,http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 浙江钱江都市,http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
 浙江经济生活,http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
@@ -1268,7 +1244,6 @@ GRTN文化,https://glive.grtn.cn/live/wenhua_test0203.m3u8?auth_key=1617289309-0
 龙游新闻综合,http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
 龙游生活娱乐,http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
 
-内蒙古,#genre#
 内蒙古卫视,https://livestream-bt.nmtv.cn/nmtv/2314general.m3u8?txSecret=dc348a27bd36fe1bd63562af5e7269ea&txTime=771EF880
 内蒙古蒙语卫视,https://livestream-bt.nmtv.cn/nmtv/2315general.m3u8?txSecret=e2b255285dd119a92c8aa5cdf00f8b84&txTime=771EF880
 内蒙古新闻综合,https://livestream-bt.nmtv.cn/nmtv/2316general.m3u8?txSecret=173f71025a2de64458989cfb281a0a37&txTime=771E8800
@@ -1278,14 +1253,12 @@ GRTN文化,https://glive.grtn.cn/live/wenhua_test0203.m3u8?auth_key=1617289309-0
 内蒙古农牧,https://livestream-bt.nmtv.cn/nmtv/2320general.m3u8?txSecret=b5e44fcd9473993661f17746112ad1b7&txTime=771E8800
 内蒙古蒙语文化,https://livestream-bt.nmtv.cn/nmtv/2321general.m3u8?txSecret=2250268a1d326dbbc4cbf0ba32649ca5&txTime=771E8800
 
-宁夏,#genre#
 宁夏卫视,https://hls.ningxiahuangheyun.com/live/nxws1M.m3u8
 宁夏公共,https://hls.ningxiahuangheyun.com/live/nxgg1M.m3u8
 宁夏经济,https://hls.ningxiahuangheyun.com/live/nxjj1M.m3u8
 宁夏文旅,https://hls.ningxiahuangheyun.com/live/nxwl1M.m3u8
 宁夏少儿,https://hls.ningxiahuangheyun.com/live/nxse1M.m3u8
 
-新疆,#genre#
 石河子新闻,http://124.88.144.73:1935/live/xwzh/playlist.m3u8
 石河子经济,http://124.88.144.73:1935/live/dywt/playlist.m3u8
 石河子影视,http://124.88.144.73:1935/live/jjsh/playlist.m3u8
