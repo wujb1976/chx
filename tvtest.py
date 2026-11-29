@@ -17,24 +17,42 @@ results = []
 channels = []
 error_channels = []
 
-with open("tvlist.txt", 'r', encoding='utf-8') as file:
-    lines = file.readlines()
-    for line in lines:
+# utf-8-sig 可兼容带 BOM 的清单文件
+with open("tvlist.txt", 'r', encoding='utf-8-sig') as file:
+    for line in file:
         line = line.strip()
-        if line:
-            channel_name, channel_url = line.split(',')
-            channels.append((channel_name, channel_url))
+        if not line:
+            continue
+        # 按 URL 起点切分：频道名或链接里都可能带逗号，
+        # 直接 split(',') 会返回 3 段以上导致解包失败；
+        # 以 http(s):// 为界切分可同时兼容这两种情况
+        m = re.search(r',\s*(https?://)', line)
+        if m:
+            channel_name = line[:m.start()].strip()
+            channel_url = line[m.start(1):].strip()
+        else:
+            parts = line.split(',', 1)
+            if len(parts) != 2:
+                print(f"跳过格式异常的频道行: {line}")
+                continue
+            channel_name, channel_url = parts[0].strip(), parts[1].strip()
+        channels.append((channel_name, channel_url))
 
 # 定义工作线程函数
 def worker():
     while True:
         # 从队列中获取一个任务
         channel_name, channel_url = task_queue.get()
+        content = None
+        response_time = 0
         try:
-            channel_url_t = channel_url.rstrip(channel_url.split('/')[-1])  # m3u8链接前缀
-            lines = requests.get(channel_url, timeout = 1).text.strip().split('\n')  # 获取m3u8文件内容
-            ts_lists = [line.split('/')[-1] for line in lines if line.startswith('#') == False]  # 获取m3u8文件下视频流后缀
-            ts_lists_0 = ts_lists[0].rstrip(ts_lists[0].split('.ts')[-1])  # m3u8链接前缀
+            channel_url_t = channel_url.rsplit('/', 1)[0] + '/'  # m3u8链接前缀
+            lines = requests.get(channel_url, timeout = 1).text.strip().split('\n')
+            ts_lists = [line.strip().split('/')[-1] for line in lines
+                        if line.strip() and not line.strip().startswith('#')]
+            if not ts_lists:
+                raise ValueError("m3u8 中未找到 ts 片段")
+            ts_lists_0 = ts_lists[0].split('?')[0]  # 本地临时文件名，去掉查询参数
             ts_url = channel_url_t + ts_lists[0]  # 拼接单个视频片段下载链接
 
             # 多获取的视频数据进行5秒钟限制
@@ -44,23 +62,19 @@ def worker():
                 end_time = time.time()
                 response_time = (end_time - start_time) * 1
 
-            if content:
+            if content and response_time > 0:
                 with open(ts_lists_0, 'ab') as f:
                     f.write(content)  # 写入文件
                 file_size = len(content)
-                # print(f"文件大小：{file_size} 字节")
                 download_speed = file_size / response_time / 1024
-                # print(f"下载速度：{download_speed:.3f} kB/s")
-                normalized_speed = min(max(download_speed / 1024, 0.001), 100)  # 将速率从kB/s转换为MB/s并限制在1~100之间
-                #print(f"标准化后的速率：{normalized_speed:.3f} MB/s")
-
+                normalized_speed = min(max(download_speed / 1024, 0.001), 100)  # MB/s，限制 0.001~100
                 # 删除下载的文件
                 os.remove(ts_lists_0)
                 result = channel_name, channel_url, f"{normalized_speed:.3f} MB/s"
                 results.append(result)
                 numberx = (len(results) + len(error_channels)) / len(channels) * 100
                 print(f"可用频道：{len(results)} 个 , 不可用频道：{len(error_channels)} 个 , 总频道：{len(channels)} 个 ,总进度：{numberx:.2f} %。")
-        except:
+        except Exception:
             error_channel = channel_name, channel_url
             error_channels.append(error_channel)
             numberx = (len(results) + len(error_channels)) / len(channels) * 100
