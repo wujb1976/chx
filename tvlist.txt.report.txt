@@ -1,0 +1,43 @@
+# 频道名,分类,速度,地址
+ABN China,其他,0.022 MB/s,https://mediaserver.abnvideos.com/streams/abnchina.m3u8
+Angel TV Chinese,其他,0.000 MB/s,https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
+湖南卫视,卫视,0.417 MB/s,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+河北卫视,卫视,0.191 MB/s,https://event.pull.hebtv.com/live/live101.m3u8
+新疆卫视,卫视,0.159 MB/s,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
+安徽卫视,卫视,0.000 MB/s,https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
+QTV-5,地方,0.359 MB/s,http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
+QTV-2,地方,0.320 MB/s,http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8
+Kangba TV,地方,0.287 MB/s,http://110.185.237.164:8888/hls/30/index.m3u8
+Chuxiong News Channel,地方,0.285 MB/s,http://hwapi.yntv.net/ew265l/848y54.m3u8
+Chaozhou Public Channel,地方,0.223 MB/s,http://113.64.146.48:1688/hls/4/index.m3u8
+Siping TV,地方,0.215 MB/s,http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
+Zhejiang International Channel,地方,0.204 MB/s,https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
+Yichang Sanxia Travel & Life Channel,地方,0.194 MB/s,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+Guangxi Variety & Travel Channel,地方,0.179 MB/s,http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
+Xizang TV Tibetan,地方,0.165 MB/s,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
+Jingmen Comprehensive News Channel,地方,0.156 MB/s,https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
+Yichang Sanxia General Channel,地方,0.139 MB/s,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
+Chifeng Comprehensive News Chanel,地方,0.134 MB/s,http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
+Baicheng TV,地方,0.133 MB/s,https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+Guangzhou TV,地方,0.116 MB/s,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
+Yanbian Cinese Comprehensive Channel,地方,0.098 MB/s,https://srs.iybtv.cn/video/YBTV11/index.m3u8
+Hunan Economy Channel,地方,0.097 MB/s,https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
+Lanzhou Culture & Tourism Channel,地方,0.084 MB/s,https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
+Xizang TV Chinese,地方,0.068 MB/s,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
+Lanzhou Comprehensive News Channel,地方,0.056 MB/s,https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
+Bread TV,地方,0.031 MB/s,https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
+Tonghua TV,地方,0.001 MB/s,http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
+Nei Monggol TV,地方,0.001 MB/s,https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
+Jilin Rural Channel,地方,0.001 MB/s,https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8
+VoA TV China,地方,0.001 MB/s,https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
+Jilin City Channel,地方,0.001 MB/s,https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8
+Jilin Lifestyle Channel,地方,0.001 MB/s,https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8
+Harbin Movie Channel,地方,0.001 MB/s,https://stream.hrbtv.net/yspd/playlist.m3u8
+Jilin Movie Channel,地方,0.001 MB/s,https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8
+Harbin Comprehensive News Channel,地方,0.001 MB/s,https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
+Ando TV,地方,0.000 MB/s,http://play.kankanlive.com/live/1711956137852982.m3u8
+TV BRICS Chinese,地方,0.000 MB/s,https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
+CCTV1,央视,0.033 MB/s,http://74.91.26.218:82/live/cctv1hd.m3u8
+CCTV12,央视,0.015 MB/s,http://74.91.26.218:82/live/cctv12hd.m3u8
+CCTV+2,央视,0.001 MB/s,https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
+CCTV+1,央视,0.000 MB/s,https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
